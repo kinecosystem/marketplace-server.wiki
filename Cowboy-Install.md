@@ -1,12 +1,50 @@
-SSH into machine
-
+# Cowboy Install
+```
+# SSH into machine
 git clone https://github.com/kinfoundation/marketplace-server.git /opt/marketplace-server
 apt update -y
 apt install -y nginx
+
 # install node
 curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
+
 # install npm deps
 npm i
+
 # run the server
 npm run restart
+```
+
+paste the following to `/etc/nginx/sites-enabled/default`
+```
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server ipv6only=on;
+
+    server_name api.kinmarketplace.com;
+
+    resolver 8.8.8.8 8.8.4.4 valid=180s;
+
+    location /status {
+         return 200;
+    }
+
+    location /index.html {
+        return 444;
+    }
+
+    location / {
+        proxy_pass http://localhost:3000;
+
+        proxy_next_upstream error timeout invalid_header http_500 http_502 http_503 http_504;
+        proxy_buffering off;
+        proxy_redirect off;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Host $host:$server_port;
+        proxy_set_header X-Forwarded-Server $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+}
+```
