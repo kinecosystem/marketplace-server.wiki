@@ -48,3 +48,31 @@ server {
     }
 }
 ```
+
+paste the following into `/etc/systemd/system/marketplace.service`:
+```
+[Unit]
+Description=Run marketplace-server
+After=network.target
+
+[Service]
+User=ubuntu
+Group=www-data
+WorkingDirectory=/opt/marketplace-server
+ExecStart=/usr/bin/npm run restart
+
+[Install]
+WantedBy=multi-user.target
+```
+
+give permissions to systemd
+```
+chown ubuntu:www-data /opt/marketplace-server -R
+```
+
+start the service
+```
+systemctl start marketplace.service
+```
+
+view logs with `journalctl -u marketplace.service`
