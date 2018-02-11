@@ -84,4 +84,7 @@ start the service
 systemctl start marketplace.service
 ```
 
-view logs with `journalctl -u marketplace.service`
+## Test your work
+
+* view logs with `journalctl -u marketplace.service`
+* check endpoint `curl localhost/v1/offers`
