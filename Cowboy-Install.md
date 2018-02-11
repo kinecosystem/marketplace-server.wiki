@@ -1,4 +1,11 @@
 # Cowboy Install
+
+## set up AWS
+
+create VPC, instance, ELB
+
+## install code
+
 ```
 # SSH into machine
 git clone https://github.com/kinfoundation/marketplace-server.git /opt/marketplace-server
@@ -15,6 +22,10 @@ npm i
 # run the server
 npm run restart
 ```
+
+## install nginx
+
+`apt update && apt install -y nginx`
 
 paste the following to `/etc/nginx/sites-enabled/default`
 ```
