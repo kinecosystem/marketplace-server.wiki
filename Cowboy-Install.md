@@ -18,7 +18,7 @@ sudo apt-get install -y nodejs
 npm i
 
 # run the server
-npm run restart ## XXX we need a compile only option
+npm run build
 ```
 
 ## install nginx
@@ -68,7 +68,7 @@ After=network.target
 User=ubuntu
 Group=www-data
 WorkingDirectory=/opt/marketplace-server
-ExecStart=/usr/bin/npm run restart
+ExecStart=/usr/bin/npm run start
 
 [Install]
 WantedBy=multi-user.target
