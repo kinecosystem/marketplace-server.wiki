@@ -17,7 +17,7 @@ sudo apt-get install -y nodejs
 # install npm deps
 npm i
 
-# run the server
+# build the server
 npm run build
 ```
 
