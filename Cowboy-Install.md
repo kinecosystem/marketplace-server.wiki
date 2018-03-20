@@ -14,6 +14,9 @@ git clone https://github.com/kinfoundation/marketplace-server.git /opt/marketpla
 curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
+# install deps
+sudo apt install make
+
 # install npm deps
 npm i
 
