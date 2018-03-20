@@ -76,7 +76,7 @@ After=network.target
 User=ubuntu
 Group=www-data
 WorkingDirectory=/opt/marketplace-server
-ExecStart=/usr/bin/npm run start
+ExecStart=/usr/bin/npm run start  # for internal it's start-internal
 
 [Install]
 WantedBy=multi-user.target
