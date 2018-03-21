@@ -15,7 +15,7 @@ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
 # install deps
-sudo apt install -y build-essential python-pip 
+sudo apt install -y build-essential python-pip jq
 pip install -U pip
 pip install awscli --upgrade --user
 
@@ -25,9 +25,10 @@ npm i
 # build the server
 npm run build
 
-# get configuration (from aws ssm):
-aws ssm get-parameters --names marketplace-config --with-decryption
-```
+# get configuration (from aws ssm) and parse with jq:
+# parameters are stored as json in aws ssm parameter store under a single encrypted parameter
+# we parse the json and set the all the config files to the same value
+aws --region=us-east-1 ssm get-parameters --names prod-marketplace --with-decryption | jq '.Parameters[] | select(.Name == "prod-marketplace") | .Value | fromjson' | tee /opt/marketplace-server/config/* > /dev/null```
 
 ## install nginx
 
