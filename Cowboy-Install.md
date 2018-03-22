@@ -19,6 +19,9 @@ sudo apt install -y build-essential python-pip jq
 pip install -U pip
 pip install awscli --upgrade --user
 
+# install DD agent
+DD_API_KEY=<API_KEY> bash -c "$(curl -L https://raw.githubusercontent.com/DataDog/datadog-agent/master/cmd/agent/install_script.sh)"
+
 # install npm deps
 npm i
 
