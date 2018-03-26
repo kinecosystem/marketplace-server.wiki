@@ -4,6 +4,10 @@
 
 create VPC, instance, ELB
 
+## Set up config with Amazon Parameter Store
+
+https://console.aws.amazon.com/systems-manager/parameters/
+
 ## install code
 
 ```
