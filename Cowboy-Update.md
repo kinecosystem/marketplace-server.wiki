@@ -4,6 +4,7 @@ For both marketplace-public and marketplace-internal:
 
 * SSH to machine
 * cd to where code is `cd /opt/marketplace-server`
+* git pull
 * `npm i`
 * `make build`
 * `aws --region=us-east-1 ssm get
