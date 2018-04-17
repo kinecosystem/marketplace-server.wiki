@@ -99,6 +99,7 @@ chown ubuntu:www-data /opt/marketplace-server -R
 
 start the service
 ```
+systemctl enable marketplace.service
 systemctl start marketplace.service
 ```
 
