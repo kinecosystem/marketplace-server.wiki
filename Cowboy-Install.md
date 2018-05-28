@@ -87,6 +87,8 @@ User=ubuntu
 Group=www-data
 WorkingDirectory=/opt/marketplace-server
 ExecStart=/usr/bin/npm run start  # for internal it's start-internal
+Restart=always
+RestartSec=3
 
 [Install]
 WantedBy=multi-user.target
