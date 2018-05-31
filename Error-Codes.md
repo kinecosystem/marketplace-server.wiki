@@ -1,0 +1,34 @@
+# Marketplace Error Codes and Http Codes
+The json body error code is always prefixed by the http status code:
+
+## Unauthorized (401)
+* MissingToken: 4011
+* InvalidToken: 4012
+* InvalidApiKey: 4013
+* JwtKidMissing: 4014
+* TOSMissingOrOldToken: 4015
+
+## NotFound (404)
+* App: 4041
+* Offer: 4042
+* Order: 4043
+* PublicKey: 4044
+* OfferCapReached: 4045
+
+## RequestTimeout: (408)
+* OpenOrderExpired: 4081
+
+## Conflict: (409)
+* ExternalOrderAlreadyCompleted: 4091
+* ExternalEarnOfferByDifferentUser: 4092
+* CompletedOrderCantTransitionToFailed: 4093
+
+## InternalServerError: (500)
+* OpenedOrdersOnly: 5001
+* OpenedOrdersUnreturnable: 5002
+
+## BadRequest: (400)
+* UnknownSignInType: 4001
+* WrongJWTAlgorithm: 4002
+* InvalidPollAnswers: 4003
+* InvalidExternalOrderJWT: 4004
