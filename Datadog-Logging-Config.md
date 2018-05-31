@@ -14,3 +14,9 @@ add the following to `/etc/rsyslog.conf`:
 ```
 module(load="imfile" PollingInterval="10") #needs to be done just once - datadog
 ```
+
+
+restart rsyslog:
+```
+systemctl restart rsyslog
+```
