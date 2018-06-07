@@ -37,6 +37,12 @@ npm run build
 # we parse the json and set the all the config files to the same value
 aws --region=us-east-1 ssm get-parameters --names prod-marketplace --with-decryption | jq '.Parameters[] | select(.Name == "prod-marketplace") | .Value | fromjson' | tee /opt/marketplace-server/config/* > /dev/null
 
+# Get the public/ private keys
+## for public
+/opt/marketplace-server/operational/get_keys.sh
+## for private
+/opt/marketplace-server/operational/get_keys.sh private
+
 ```
 
 ## install nginx
