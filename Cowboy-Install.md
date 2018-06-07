@@ -114,4 +114,4 @@ systemctl start marketplace.service
 ## Test your work
 
 * view logs with `journalctl -u marketplace.service`
-* check endpoint `curl localhost/v1/offers`
+* check endpoint `curl localhost/status`
