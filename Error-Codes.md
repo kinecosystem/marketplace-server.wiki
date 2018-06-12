@@ -5,7 +5,7 @@ The json body error code is always prefixed by the http status code:
 * MissingToken: 4011
 * InvalidToken: 4012
 * InvalidApiKey: 4013
-* TOSMissingOrOldToken: 4015
+* TOSMissingOrOldToken: 4014
 
 ## NotFound (404)
 * App: 4041
