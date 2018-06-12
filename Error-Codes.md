@@ -5,7 +5,6 @@ The json body error code is always prefixed by the http status code:
 * MissingToken: 4011
 * InvalidToken: 4012
 * InvalidApiKey: 4013
-* JwtKidMissing: 4014
 * TOSMissingOrOldToken: 4015
 
 ## NotFound (404)
@@ -28,7 +27,9 @@ The json body error code is always prefixed by the http status code:
 * OpenedOrdersUnreturnable: 5002
 
 ## BadRequest: (400)
-* UnknownSignInType: 4001
-* WrongJWTAlgorithm: 4002
-* InvalidPollAnswers: 4003
-* InvalidExternalOrderJWT: 4004
+UnknownSignInType: 4001
+WrongJwtAlgorithm: 4002
+InvalidPollAnswers: 4003
+InvalidExternalOrderJwt: 4004
+InvalidJwtSignature: 4005
+JwtKidMissing: 4006
