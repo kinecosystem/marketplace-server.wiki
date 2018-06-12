@@ -27,9 +27,9 @@ The json body error code is always prefixed by the http status code:
 * OpenedOrdersUnreturnable: 5002
 
 ## BadRequest: (400)
-UnknownSignInType: 4001
-WrongJwtAlgorithm: 4002
-InvalidPollAnswers: 4003
-InvalidExternalOrderJwt: 4004
-InvalidJwtSignature: 4005
-JwtKidMissing: 4006
+* UnknownSignInType: 4001
+* WrongJwtAlgorithm: 4002
+* InvalidPollAnswers: 4003
+* InvalidExternalOrderJwt: 4004
+* InvalidJwtSignature: 4005
+* JwtKidMissing: 4006
