@@ -115,3 +115,15 @@ systemctl start marketplace.service
 
 * view logs with `journalctl -u marketplace.service`
 * check endpoint `curl localhost/status`
+
+
+# Configure DataDog Agent
+`/etc/datadog-agent/datadog.yaml`:
+
+```
+# Set the host's tags (optional)
+tags:
+  - mytag
+  - env:prod
+  - role:database
+```
