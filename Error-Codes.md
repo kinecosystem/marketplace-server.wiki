@@ -33,3 +33,4 @@ The json body error code is always prefixed by the http status code:
 * InvalidExternalOrderJwt: 4004
 * InvalidJwtSignature: 4005
 * JwtKidMissing: 4006
+* MaxWalletsExceeded: 4007
