@@ -59,10 +59,6 @@ server {
 
     resolver 8.8.8.8 8.8.4.4 valid=180s;
 
-    location /status {
-         return 200;
-    }
-
     location /index.html {
         return 444;
     }
