@@ -1,12 +1,12 @@
 ## Client SDKs and Sample apps
-https://github.com/kinecosystem/kin-ecosystem-ios-sample-app
-https://github.com/kinecosystem/kin-ecosystem-ios-sdk
-https://github.com/kinecosystem/kin-ecosystem-android-sdk (sample app bundled in repo)
+* https://github.com/kinecosystem/kin-ecosystem-ios-sample-app
+* https://github.com/kinecosystem/kin-ecosystem-ios-sdk
+* https://github.com/kinecosystem/kin-ecosystem-android-sdk (sample app bundled in repo)
 
 ## App Identifier (app_id)
 Each app in the ecosystem has an app_id. For example Kik has `kik`, Test app has `test`, Sample app has `smpl`. The app_id is used in 2 spots.
 1. as the `issuer` of the JWT messages that come from your server
-2. as an identifier attached to each transaction on the blockchain. Will be used in the future for the rewards engine.
+1. as an identifier attached to each transaction on the blockchain. Will be used in the future for the rewards engine.
 We will provide the app_id to the partner.
 
 ## JWT public keys and exchange:
