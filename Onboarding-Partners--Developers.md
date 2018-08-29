@@ -30,7 +30,8 @@ KID: "p365_0002" KEY: "----- PUBLIC KEY ----- SOME DATA2 -----"
 ```
 
 A **register** message payload for example (viewable on jwt.io) has the following header:
-```{
+```
+{
   "alg": "ES256",
   "typ": "JWT",
   "kid": "some_id"
