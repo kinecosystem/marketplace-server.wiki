@@ -24,9 +24,9 @@ What we need from the Partner is a list of keys (preferably 5 or more) so you ca
 
 you can see the above `/v1/config` endpoints as an example for our own keys, or here:
 ```
-KID: "p365_0000" KEY: "----- PUBLIC KEY ----- SOME DATA0 -----"
-KID: "p365_0001" KEY: "----- PUBLIC KEY ----- SOME DATA1 -----"
-KID: "p365_0002" KEY: "----- PUBLIC KEY ----- SOME DATA2 -----"
+KID: "es256_0000" KEY: "----- PUBLIC KEY ----- SOME DATA0 -----"
+KID: "es256_0001" KEY: "----- PUBLIC KEY ----- SOME DATA1 -----"
+KID: "es256_0002" KEY: "----- PUBLIC KEY ----- SOME DATA2 -----"
 ```
 
 A **register** message payload for example (viewable on jwt.io) has the following header:
