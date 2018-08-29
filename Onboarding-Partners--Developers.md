@@ -34,6 +34,7 @@ A **register** message payload for example (viewable on jwt.io) has the followin
   "alg": "ES256",
   "typ": "JWT",
   "kid": "some_id"
-}```
+}
+```
 
 which states that the key id used is `some_id`.
