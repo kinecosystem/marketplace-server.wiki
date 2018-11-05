@@ -4,6 +4,7 @@ For both marketplace-public and marketplace-internal:
 
 * SSH to machine
 * cd to where code is `cd /opt/marketplace-server`
+* `git status` take note of the commit in case of a rollback
 * git pull
 * `npm i`
 * `make build`
