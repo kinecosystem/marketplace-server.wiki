@@ -12,3 +12,5 @@ For both marketplace-public and marketplace-internal:
 * `sudo systemctl restart marketplace.service`
 
 Check your work with `curl localhost/status` for example
+
+* Remember to update both `marketplace-public` and `marketplace-internal`
