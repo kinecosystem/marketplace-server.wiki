@@ -35,3 +35,5 @@ The json body error code is always prefixed by the http status code:
 * JwtKidMissing: 4006
 * MaxWalletsExceeded: 4007
 * InvalidWalletAddress: 4008
+* ExpiredJwt: 4009
+* InvalidJwtIssuedTime: 40010
