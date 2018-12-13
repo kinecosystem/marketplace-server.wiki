@@ -37,3 +37,7 @@ The json body error code is always prefixed by the http status code:
 * InvalidWalletAddress: 4008
 * ExpiredJwt: 4009
 * InvalidJwtIssuedTime: 40010
+
+## TooManyRequests: (429)
+* Registrations: 4291
+* Amounts" 4292
