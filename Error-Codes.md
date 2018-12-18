@@ -40,4 +40,4 @@ The json body error code is always prefixed by the http status code:
 
 ## TooManyRequests: (429)
 * Registrations: 4291
-* Amounts" 4292
+* Amounts: 4292
