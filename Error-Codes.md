@@ -47,6 +47,7 @@ The json body error code is always prefixed by the http status code:
 ## TooManyRequests: (429)
 * Registrations: 4291
 * Amounts: 4292
+* UserRequests: 4293
 
 ## InternalServerError: (500)
 * OpenedOrdersOnly: 5001
