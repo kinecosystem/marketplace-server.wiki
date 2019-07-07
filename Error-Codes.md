@@ -2,7 +2,7 @@
 The json body error code is always prefixed by the http status code:
 
 ## BadRequest: (400)
-* ClientSteamError: 4000
+* ClientStreamError: 4000
 * UnknownSignInType: 4001
 * WrongJwtAlgorithm: 4002
 * InvalidPollAnswers: 4003
